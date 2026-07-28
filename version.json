@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.1",
-    "url":  "https://github.com/tlalos/cleanroom-bridge-releases/releases/download/v1.0.1/CleanRoomScaleBridgeSetup-1.0.1.exe",
-    "notes":  "Kern PJN balance support: readings containing \u0027/\u0027 are treated as grams (no x1000) for weight type 8."
+    "version":  "1.0.2",
+    "url":  "https://github.com/tlalos/cleanroom-bridge-releases/releases/download/v1.0.2/CleanRoomScaleBridgeSetup-1.0.2.exe",
+    "notes":  "Kern PJN: preserve decimals - a stray \u0027/\u0027 inside the number (e.g. +00003./8 = 3.8) is removed instead of truncating."
 }
