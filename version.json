@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.4",
-    "url":  "https://github.com/tlalos/cleanroom-bridge-releases/releases/download/v1.0.4/CleanRoomScaleBridgeSetup-1.0.4.exe",
-    "notes":  "Live weight without delay: the bridge reads everything received from the balance and sends only the newest reading (no backlog)."
+    "version":  "1.0.5",
+    "url":  "https://github.com/tlalos/cleanroom-bridge-releases/releases/download/v1.0.5/CleanRoomScaleBridgeSetup-1.0.5.exe",
+    "notes":  "Scale readings with spaces inside the number are read (e.g. KERN \u0027-    12.345 g\u0027); includes 1.0.4 newest-reading fix."
 }
