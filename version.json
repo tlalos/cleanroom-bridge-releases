@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.3",
-    "url":  "https://github.com/tlalos/cleanroom-bridge-releases/releases/download/v1.0.3/CleanRoomScaleBridgeSetup-1.0.3.exe",
-    "notes":  "Show setup version in the title bar + header badge; includes the Kern PJN decimal fix (stray \u0027/\u0027 inside the number is removed, e.g. +00003./8 = 3.8)."
+    "version":  "1.0.4",
+    "url":  "https://github.com/tlalos/cleanroom-bridge-releases/releases/download/v1.0.4/CleanRoomScaleBridgeSetup-1.0.4.exe",
+    "notes":  "Live weight without delay: the bridge reads everything received from the balance and sends only the newest reading (no backlog)."
 }
